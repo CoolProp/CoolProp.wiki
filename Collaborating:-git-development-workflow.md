@@ -1,0 +1,57 @@
+# Collaborator Workflow
+## Who is a collaborator?
+
+Collaborators are those who have been granted write access to the main repository of a project, in this case CoolProp/CoolProp. This repository will be referred to as **upstream** in this document.
+
+You might want want to know [[how a collaborator is different from a contributor|Contributors-vs-Collaborators]]. The **Collaborator Workflow** is used primarily for the following:
+
+* Merging **contributor** branches into **upstream/master** and/or **upstream/release** branches.
+* Creating **upstream/development** branches.
+* Tagging released versions within **master** and **release** branches.
+
+If you are not a CoolProp Collaborator, you will want to use the [[Contributor|Contributing:-git-development-workflow]] workflow.
+
+## Branching Model
+### Merging topic branches
+* Topic branches **must** merge into the **master** branch.
+* Merging a topic branch puts it into the _next_ release, that is the next release created from **master** and/or the next patch release created from a specific **release** branch.
+
+### Steps
+Add remote repo for contributor/collaborator, if necessary (only needs to be done once per collaborator):
+
+```bash
+$ git remote add _bobuser_ https://github.com/_bobuser_/CoolProp.git
+```
+
+`Fetch` remote:
+
+```bash
+$ git fetch _bobuser_
+```
+
+Merge **topic branch** into **master**:
+
+```bash
+$ git checkout master
+Switched to branch 'master'
+$ git merge --no-ff _bobuser_/topic-13
+Updating ea1b82a..05e9557
+(Summary of changes)
+$ git push upstream master
+```
+
+The `–no-ff` flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a topic branch and groups together all commits that together added the topic.
+
+## Release branches
+
+**_Ian & Jorrit need to add content here_**
+
+## Tagging a Release  
+
+**_Ian & Jorrit need to add content here_**
+
+## Any Other Branches Worth Mentioning
+
+**_Ian & Jorrit need to add content here_**
+
+
