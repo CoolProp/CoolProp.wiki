@@ -162,7 +162,7 @@ Sync your local master, pulling in your newly accepted code:
 
 ```bash
 $ git checkout master
-$ git pull --rebase
+$ git pull --rebase upstream master
 ```
 
 Remove your local branch using `-d` to ensure that it has been merged by upstream. Branch `-d` will not delete a branch that is not an ancestor of your current head.
