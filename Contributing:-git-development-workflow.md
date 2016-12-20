@@ -23,7 +23,7 @@ A contributor can be anyone! It could be you. Continue reading this section if y
 
 
 ```bash
-$ git clone https://github.com/_username_/CoolProp.git
+$ git clone https://github.com/coolprop/coolprop --recursive
 ```
 
 * Enter the CoolProp directory and add the **upstream** remote
