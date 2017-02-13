@@ -19,3 +19,6 @@ This is the CoolProp main repository for active development.  If you wish to con
 * [Information for Developers](http://www.coolprop.org/develop/index.html) of [**CoolProp**](http://www.coolprop.org)  
 * [[Coding Guidelines|Coding Guidelines]]
 
+# Frequently Asked Questions  
+
+Please see the [FAQ file](https://github.com/CoolProp/CoolProp/blob/master/FAQ.md) in the main repository.
