@@ -3,6 +3,6 @@
 * Please try to write [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) code.
 
 ## Additional Resources
-* [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md).
+* [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 
 
