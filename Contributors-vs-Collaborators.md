@@ -1,4 +1,4 @@
-# Contributors vs. Collaborators
+
 Before continuing you need to understand the difference between a contributor and a collaborator.
 
 * Contributor: A contributor is someone from the outside not on the [[core development team]] of the project that wants to contribute some changes to a project.
