@@ -1,5 +1,3 @@
-# Contributing
-
 This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of CoolProp. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](http://www.doctrine-project.org/) project.
 
 # [[Contributors vs Collaborators|Contributors-vs-Collaborators]]  
