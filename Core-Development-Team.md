@@ -1,4 +1,3 @@
-## CoolProp Main Developers  
 
 The primary developers are:  
 * Ian Bell, Bell Thermal Consultants
