@@ -1,4 +1,3 @@
-# Collaborator Workflow
 ## Who is a collaborator?
 
 Collaborators are those who have been granted write access to the main repository of a project, in this case CoolProp/CoolProp. This repository will be referred to as **upstream** in this document.
