@@ -21,7 +21,7 @@ A contributor can be anyone! It could be you. Continue reading this section if y
 
 
 ```bash
-$ git clone https://github.com/coolprop/coolprop --recursive
+$ git clone https://github.com/MyGitHubAccount/coolprop.git --recursive
 ```
 
 * Enter the CoolProp directory and add the **upstream** remote
@@ -30,6 +30,13 @@ $ git clone https://github.com/coolprop/coolprop --recursive
 $ cd CoolProp
 $ git remote add upstream https://github.com/CoolProp/CoolProp.git
 ```
+
+* Check that your remotes are set up properly.  The command below should list your `origin` and `upstream` remotes. Just remember that `origin` is your forked copy (on your user account) that you made of the `upstream` (CoolProp/CoolProp) repository.
+
+```bash
+$ git remote -v
+```
+
 
 ## Keeping your master up-to-date!
 Once all this is done, you’ll be able to keep your local master up to date with the simple command:
