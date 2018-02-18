@@ -8,3 +8,4 @@ Continue reading to learn about the workflow for both contributors and collabora
 
 [[Back to Contributing Workflow|Contributing:-git-development-workflow]]  
 [[Back to Collaboration Workflow|Collaborating:-git-development-workflow]]  
+
