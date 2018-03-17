@@ -43,14 +43,19 @@ The `–no-ff` flag causes the merge to always create a new commit object, even 
 
 ## Release branches
 
-**_Ian & Jorrit need to add content here_**
+Releases are coordinated among the core development team and come in three flavors:
+* Major
+* Minor
+* Patch
+
+The release process involves creating an official Github Release (including tags, change summaries, etc.) as well as tagging a new release version on the binary repository on SourceForge.  This process is documented in the [Release Checklist](http://www.coolprop.org/develop/release.html)
 
 ## Tagging a Release  
 
-**_Ian & Jorrit need to add content here_**
+Releases are tagged with a version according to the standard convention of **Major.Minor.Patch**.  Depending on the release change log, the release will be tagged appropriately with all qualifiers (alpha, dev, ...) from the version number.
 
 ## Any Other Branches Worth Mentioning
 
-**_Ian & Jorrit need to add content here_**
+**coverity_scan**: New merges are automatically added to the coverity_scan branch so that code changes can be tested automatically against a number of standard compilers.  This should be an automatic processes at this point.
 
 
