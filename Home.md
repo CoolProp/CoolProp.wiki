@@ -12,6 +12,15 @@ This is the CoolProp main repository for active development.  If you wish to con
 * User-friendly interface around the full capabilities of NIST REFPROP
 * Cubic equations of state (SRK, PR)
 
+# Contributing
+
+Contributions to the CoolProp project are welcomed and encouraged!  Become a Contributor and help us make CoolProp better! There is always a need for:
+* Bug fixes and patches
+* Code enhancements
+* New features
+* New CoolProp wrappers
+* New material properties
+
 # Development Guidance 
 
 * [[Contributing: git development workflow|Contributing:-git-development-workflow]]  
