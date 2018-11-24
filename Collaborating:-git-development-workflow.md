@@ -58,4 +58,6 @@ Releases are tagged with a version according to the standard convention of **Maj
 
 **coverity_scan**: New merges are automatically added to the coverity_scan branch so that code changes can be tested automatically against a number of standard compilers.  This should be an automatic processes at this point.
 
+## Testing a User's Pull Request
 
+It may be necessary to fetch another user's pull request branch locally for testing purposes before merging.  There are great instructions for this located in the ProjectPorcupine Wiki in [How to Test a Pull Request](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-to-Test-a-Pull-Request) (rather than reproducing the instructions here).
