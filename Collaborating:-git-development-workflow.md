@@ -52,11 +52,11 @@ The release process involves creating an official Github Release (including tags
 
 ## Tagging a Release  
 
-Releases are tagged with a version according to the standard convention of **Major.Minor.Patch**.  Depending on the release change log, the release will be tagged appropriately with all qualifiers (alpha, dev, ...) from the version number.
+Releases are tagged with a version according to the standard convention of **Major.Minor.Patch**.  Depending on the release changelog, the release will be tagged appropriately with all qualifiers (alpha, dev, ...) from the version number.
 
 ## Any Other Branches Worth Mentioning
 
-**coverity_scan**: New merges are automatically added to the coverity_scan branch so that code changes can be tested automatically against a number of standard compilers.  This should be an automatic processes at this point.
+**coverity_scan**: New merges are automatically added to the coverity_scan branch so that code changes can be tested automatically against a number of standard compilers.  This should be an automatic process at this point.
 
 ## Testing a User's Pull Request
 
