@@ -21,20 +21,22 @@ A contributor can be anyone! It could be you. Continue reading this section if y
 
 
 ```bash
-$ git clone https://github.com/MyGitHubAccount/coolprop.git --recursive
+git clone https://github.com/<MyGitHubAccount>/coolprop.git
 ```
+
+> **NOTE** With recent changes in CoolProp 8.0.0, it is no longer necessary to use the ``--recursive`` option to clone copies of dependencies into the local repository.  The CMake package manager (CPM) will clone copies of dependency code at build time. If cloning an earlier version of CoolProp, add ``--recursive`` to the end of the command above to clone all external dependency code into the local CoolProp repository as well.
 
 * Enter the CoolProp directory and add the **upstream** remote
 
 ```bash
-$ cd CoolProp
-$ git remote add upstream https://github.com/CoolProp/CoolProp.git
+cd CoolProp
+git remote add upstream https://github.com/CoolProp/CoolProp.git
 ```
 
 * Check that your remotes are set up properly.  The command below should list your `origin` and `upstream` remotes. Just remember that `origin` is your forked copy (on your user account) that you made of the `upstream` (CoolProp/CoolProp) repository.
 
 ```bash
-$ git remote -v
+git remote -v
 ```
 
 
@@ -42,14 +44,14 @@ $ git remote -v
 Once all this is done, you’ll be able to keep your local master up to date with the simple command:
 
 ```bash
-$ git checkout master
-$ git pull --rebase upstream master
+git checkout master
+git pull --rebase upstream master
 ```
   
 You will also need to push any updates to your forked repository on Github with:  
 
 ```bash
-$ git push origin master
+git push origin master
 ```
   
 ## Branching Model
@@ -151,7 +153,7 @@ $ git push origin topic-13
 To git@github.com:hobouser/CoolProp.git
     * [new branch]      topic-13 -> topic-13
 ```
-> **WARNING** Do not pull your changes into your local **master**, push **master** to **origin**, and generate your pull request from there; it will send the complete commit history of your local repository with the pull request and annoy your upstream collaborator on a grand scale.  
+> **WARNING** Do not pull your changes into your local **master**, push your **development branch** to **origin**, and generate your pull request from there; it will send the complete commit history of your local repository with the pull request and annoy your upstream collaborator on a grand scale.  
 
 This puts your development branch on your forked repository on GitHub. Now you are ready to send a pull request from this branch on **origin** to the **upstream** repository (and update the GitHub issue tracker) to let a collaborator know your branch is ready to be merged.  
 * Open your forked repository on Github in your browser  
