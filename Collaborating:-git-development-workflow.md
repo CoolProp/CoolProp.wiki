@@ -61,3 +61,13 @@ Releases are tagged with a version according to the standard convention of **Maj
 ## Testing a User's Pull Request
 
 It may be necessary to fetch another user's pull request branch locally for testing purposes before merging.  There are great instructions for this located in the ProjectPorcupine Wiki in [How to Test a Pull Request](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-to-Test-a-Pull-Request) (rather than reproducing the instructions here).
+
+## Beads
+
+Need a section here on Beads for collaborators (Core Team):
+- What are Beads?
+- How to create issues as Beads?
+- How to attach a Bead to an existing (user created) Issue?
+- How to keep them in sync with the main repository?
+- How to address Beads with AI agents and create pull requests to close them?
+
