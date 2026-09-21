@@ -39,7 +39,7 @@ Updating ea1b82a..05e9557
 $ git push upstream master
 ```
 
-The `–no-ff` flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a topic branch and groups together all commits that together added the topic.
+The `--no-ff` flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a topic branch and groups together all commits that together added the topic.
 
 ## Release branches
 
@@ -56,7 +56,7 @@ Releases are tagged with a version according to the standard convention of **Maj
 
 ## Any Other Branches Worth Mentioning
 
-**coverity_scan**: New merges are automatically added to the coverity_scan branch so that code changes can be tested automatically against a number of standard compilers.  This should be an automatic process at this point.
+**coverity_scan**: New code can be added to the coverity_scan branch so that code changes can be tested against a number of standard compilers.  This does not happen automatically but needs a manual trigger.
 
 ## Testing a User's Pull Request
 
