@@ -25,7 +25,7 @@ Contributions to the CoolProp project are welcomed and encouraged!  Become a Con
 
 * [[Contributing: git development workflow|Contributing:-git-development-workflow]]  
 * [[Collaborating: git development workflow|Collaborating:-git-development-workflow]]  
-* [Information for Developers](http://www.coolprop.org/develop/index.html) of [**CoolProp**](http://www.coolprop.org)  
+* [Information for Developers](https://www.coolprop.org/develop/index.html) of [**CoolProp**](https://www.coolprop.org)  
 * [[Coding Guidelines|Coding Guidelines]]
 
 # Frequently Asked Questions  
