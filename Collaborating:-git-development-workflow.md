@@ -48,7 +48,7 @@ Releases are coordinated among the core development team and come in three flavo
 * Minor
 * Patch
 
-The release process involves creating an official Github Release (including tags, change summaries, etc.) as well as tagging a new release version on the binary repository on SourceForge.  This process is documented in the [Release Checklist](http://www.coolprop.org/develop/release.html)
+The release process involves creating an official Github Release (including tags, change summaries, etc.) as well as tagging a new release version on the binary repository on SourceForge.  This process is documented in the [Release Checklist](https://www.coolprop.org/develop/release.html)
 
 ## Tagging a Release  
 
