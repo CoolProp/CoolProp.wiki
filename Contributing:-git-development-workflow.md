@@ -1,4 +1,4 @@
-This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of CoolProp. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Structured Dynamics](https://www.doctrine-project.org/) project.  Very similar instructions and workflow can be found at [The Beginner's Guide to Contributing to a Github Project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
+This documentation aims to document how contributors should work when using Git, GitHub, and the development workflow. This workflow supports the parallel development on multiple major versions of CoolProp. However, older versions only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Doctrine](https://www.doctrine-project.org/) project.  Very similar instructions and workflow can be found at [The Beginner's Guide to Contributing to a Github Project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 
 # [[Contributors vs Collaborators|Contributors-vs-Collaborators]]  
   
@@ -8,7 +8,7 @@ The CoolProp collaboration team will use a slightly different [[Collaboration Wo
 
 ## Overview
 
-![CoolProp's Git Development Workflow](https://github.com/henningjp/WikiImages/blob/master/GItHub%20Workflow.png)
+![CoolProp's Git Development Workflow](https://raw.githubusercontent.com/henningjp/WikiImages/master/GItHub%20Workflow.png)
 
 ## Who is a contributor? 
 A contributor can be anyone! It could be you. Continue reading this section if you wish to get involved and contribute back to CoolProp.
@@ -21,7 +21,7 @@ A contributor can be anyone! It could be you. Continue reading this section if y
 
 
 ```bash
-git clone https://github.com/<MyGitHubAccount>/coolprop.git
+git clone https://github.com/<MyGitHubAccount>/CoolProp.git
 ```
 
 > **NOTE** With recent changes in CoolProp 8.0.0, it is no longer necessary to use the ``--recursive`` option to clone copies of dependencies into the local repository.  The CMake package manager (CPM) will clone copies of dependency code at build time. If cloning an earlier version of CoolProp, add ``--recursive`` to the end of the command above to clone all external dependency code into the local CoolProp repository as well.
@@ -41,7 +41,7 @@ git remote -v
 
 
 ## Keeping your master up-to-date!
-Once all this is done, you’ll be able to keep your local master up to date with the simple command:
+Once all this is done, you'll be able to keep your local master up to date with the simple command:
 
 ```bash
 git checkout master
@@ -57,20 +57,18 @@ git push origin master
 ## Branching Model
 The following names will be used to differentiate between the different repositories:
 
-* **upstream** - The “official” CoolProp repository (what is on CoolProp's GitHub account)
+* **upstream** - The "official" CoolProp repository (what is on CoolProp's GitHub account)
 * **origin** - Your fork of the official repository on GitHub (what is on your GitHub account)
 * **local** - This will be your local clone of **origin** (what is on your computer)
 
 As a **contributor** you will push your completed **local** topic branch to **origin**. As a **contributor** you will pull updates from **upstream**.
 
 ## Primary Branches
-The upstream repository holds the following primary branch:
+The upstream repository holds the following primary branches:
 
 * **upstream/master** Development towards the next release.
 * **upstream/release** Release versions of the code - no development.
 * There may be other branches from time to time (develop, release, etc.) that the main collaboration team uses to do their own development, but you don't need to worry about them at this time.
-
-These branches exist in parallel, are permanent and are defined as follows:
 
 **upstream/master** is the branch where the source code of **HEAD** always reflects the latest version. Each released major stable version will be a tagged commit in the **upstream/master** branch.
 
@@ -122,7 +120,7 @@ $ git commit -m "Put your commit message here that briefly describes your commit
 ```
   
 ### Merge In Any Recent Changes from the **Upstream** Remote  
-Next, merge or rebase your commit against **upstream/master**.  With your work done in a **local** topic branch, you’ll want to assist upstream merge by rebasing your commits.  You can either do this manually with `fetch` then `rebase`, or use the `pull --rebase` shortcut.  You may encounter merge conflicts, which you should fix and then mark as fixed with add, and then continue rebasing with `rebase --continue`. At any stage, you can abort the `rebase` with `rebase --abort` unlike nasty merges which will leave files strewn everywhere.
+Next, merge or rebase your commit against **upstream/master**.  With your work done in a **local** topic branch, you'll want to assist upstream merge by rebasing your commits.  You can either do this manually with `fetch` then `rebase`, or use the `pull --rebase` shortcut.  You may encounter merge conflicts, which you should fix and then mark as fixed with add, and then continue rebasing with `rebase --continue`. At any stage, you can abort the `rebase` with `rebase --abort` unlike nasty merges which will leave files strewn everywhere.
 
 ```bash
 $ git fetch upstream
@@ -150,7 +148,7 @@ Next, push your development branch to **origin** (not your local master! - rooki
 
 ```bash
 $ git push origin topic-13
-To git@github.com:hobouser/CoolProp.git
+To git@github.com:bobuser/CoolProp.git
     * [new branch]      topic-13 -> topic-13
 ```
 > **WARNING** Do not pull your changes into your local **master**, push your **development branch** to **origin**, and generate your pull request from there; it will send the complete commit history of your local repository with the pull request and annoy your upstream collaborator on a grand scale.  
