@@ -1,7 +1,7 @@
 ![CoolProp Logo](https://raw.githubusercontent.com/henningjp/WikiImages/master/CoolProp.png)
 # Welcome to the CoolProp Wiki!  
 
-This is the CoolProp main repository for active development.  If you wish to contribute, please fork from this repository and make pull from your own fork.  These purpose of these wiki pages is to provide guidance on contributing using git and Github and to help new contributors understand how the process works.
+This is the CoolProp main repository for active development.  If you wish to contribute, please fork from this repository and make pull from your own fork.  The purpose of these wiki pages is to provide guidance on contributing using git and Github and to help new contributors understand how the process works.
 
 # About
 [CoolProp](https://www.coolprop.org) is a C++ library that implements:  
