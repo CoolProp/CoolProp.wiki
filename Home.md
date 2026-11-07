@@ -32,6 +32,10 @@ Contributions to the CoolProp project are welcomed and encouraged!  Become a Con
 * [Information for Developers](https://www.coolprop.org/develop/index.html) of [**CoolProp**](https://www.coolprop.org)  
 * [[Coding Guidelines]]
 
+# Performance Notes
+
+* [[Mixture PT flash in CoolProp 8.1|Mixture-PT-flash-in-CoolProp-8.1]]: what changed since 8.0, and a comparison with REFPROP
+
 # Frequently Asked Questions  
 
 Please see the [FAQ file](https://github.com/CoolProp/CoolProp/blob/master/FAQ.md) in the main repository.
