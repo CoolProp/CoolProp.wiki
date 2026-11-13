@@ -99,22 +99,24 @@ R454B is CoolProp's `HEOS` against REFPROP's default mixture model.  The two use
 
 Each point in the figure is one state, colored by CoolProp's time divided by `TPFLSH`'s time, on a log scale: blue is faster than REFPROP, red is slower.  States that CoolProp returns as two-phase are outlined.  The markers show states where one of the two codes gave a wrong answer, as defined below.
 
-![CoolProp 8.1 PT flash time relative to REFPROP 10 TPFLSH, per state](images/pt-flash-8.1/v81_vs_refprop.png)
+[![CoolProp 8.1 PT flash time relative to REFPROP 10 TPFLSH, per state](images/pt-flash-8.1/v81_vs_refprop.png)](images/pt-flash-8.1/v81_vs_refprop.pdf)
+
+Click the figure, or [open the PDF](images/pt-flash-8.1/v81_vs_refprop.pdf) (4.6 MB), for one page per mixture at full size.  The panel titles leave out states where either code raised an error, so their total-time ratios can differ slightly from the table below.
 
 | Mixture | Model | 8.1 median | TPFLSH median | Median of per-state ratio | Total-time ratio | States where 8.1 is faster |
 |---|---|---|---|---|---|---|
-| C1/C2 50/50 | GERG-2008 | 38 µs | 75 µs | 1.7× faster | 4.7× faster | 81% |
-| C1/C2/C3 50/30/20 | GERG-2008 | 61 µs | 146 µs | 1.8× faster | 4.2× faster | 84% |
-| Amarillo natural gas (10 components) | GERG-2008 | 367 µs | 1.2 ms | 3.9× faster | 3.5× faster | 84% |
-| C1/H2S 50/50 | GERG-2008 | 31 µs | 66 µs | 2.8× faster | 13× faster | 91% |
-| humid air, x_w = 0.02 | GERG-2008 | 205 µs | 306 µs | 4.5× faster | 15× faster | 71% |
-| R454B | HEOS against REFPROP default | 61 µs | 98 µs | 1.9× faster | 5.5× faster | 79% |
-| N2/C1/C2/nC4/nC5 | GERG-2008 | 425 µs | 834 µs | 1.9× faster | 1.2× faster | 66% |
-| CO2/H2 96.77/3.23 | GERG-2008 | 35 µs | 70 µs | 2.1× faster | 10× faster | 92% |
-| CO2/N2/O2/He | GERG-2008 | 70 µs | 222 µs | 3.3× faster | 7.6× faster | 99% |
-| N2/O2/Ar (O2-enriched air) | GERG-2008 | 200 µs | 90 µs | 2.9× slower | 3.3× faster | 32% |
-| CO2/H2O 99/1 | EOS-CG | 349 µs | 214 µs | 1.4× faster | 1.5× slower | 58% |
-| CO2/H2O 50/50 | EOS-CG | 233 µs | 4.0 ms | 14.5× faster | 5.2× faster | 84% |
+| C1/C2 50/50 | GERG-2008 | 38 µs | 71 µs | 1.7× faster | 4.7× faster | 81% |
+| C1/C2/C3 50/30/20 | GERG-2008 | 61 µs | 145 µs | 1.8× faster | 4.0× faster | 83% |
+| Amarillo natural gas (10 components) | GERG-2008 | 362 µs | 1.2 ms | 3.8× faster | 3.4× faster | 84% |
+| C1/H2S 50/50 | GERG-2008 | 32 µs | 66 µs | 2.7× faster | 13× faster | 91% |
+| humid air, x_w = 0.02 | GERG-2008 | 210 µs | 314 µs | 4.5× faster | 15× faster | 71% |
+| R454B | HEOS against REFPROP default | 62 µs | 99 µs | 1.9× faster | 5.5× faster | 79% |
+| N2/C1/C2/nC4/nC5 | GERG-2008 | 463 µs | 846 µs | 1.8× faster | 1.2× faster | 65% |
+| CO2/H2 96.77/3.23 | GERG-2008 | 36 µs | 72 µs | 2.1× faster | 10× faster | 92% |
+| CO2/N2/O2/He | GERG-2008 | 70 µs | 225 µs | 3.3× faster | 7.6× faster | 99% |
+| N2/O2/Ar (O2-enriched air) | GERG-2008 | 206 µs | 90 µs | 3.0× slower | 3.2× faster | 32% |
+| CO2/H2O 99/1 | EOS-CG | 334 µs | 207 µs | 1.4× faster | 1.5× slower | 58% |
+| CO2/H2O 50/50 | EOS-CG | 238 µs | 4.0 ms | 14× faster | 5.2× faster | 84% |
 
 The total-time ratio is often more favorable to CoolProp than the median, because `TPFLSH` has the longer tail of slow states.  The exceptions are N2/C1/C2/nC4/nC5 and CO₂/H₂O 99/1, where CoolProp has the longer tail.
 
@@ -157,7 +159,7 @@ The table above flags 141 CoolProp answers out of 110,000 (R454B is not scored).
 * **48 states are wrong in the reference, not in CoolProp**: 45 in CO₂/H₂O 50/50 at low pressure, and 3 in C1/H₂S.  At these states CoolProp, `TPFLSH` and the independent split agree with one another and disagree with the reference.  They are counted against CoolProp above and listed here for completeness.
 
 Speed:
-* N2/O2/Ar is 2.9× slower than `TPFLSH` for the median state, though faster in total.  About 18% of its time is spent unwinding exceptions in the warm-started density solves and the split, which use exceptions for normal control flow.
+* N2/O2/Ar is 3.0× slower than `TPFLSH` for the median state, though faster in total.  About 18% of its time is spent unwinding exceptions in the warm-started density solves and the split, which use exceptions for normal control flow.
 * CO₂/H₂O 99/1 is 1.5× slower than `TPFLSH` in total.  A quarter of its time goes into assembling the Chebyshev tables, which for EOS-CG include the non-analytic terms.
 * The slowest areas relative to `TPFLSH`, shown in red in the map above, are N2/O2/Ar above about 130 K, humid air at high pressure, and the Amarillo gas above about 300 K and 5 MPa.
 
