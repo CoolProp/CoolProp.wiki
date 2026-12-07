@@ -62,12 +62,44 @@ Releases are tagged with a version according to the standard convention of **Maj
 
 It may be necessary to fetch another user's pull request branch locally for testing purposes before merging.  There are great instructions for this located in the ProjectPorcupine Wiki in [How to Test a Pull Request](https://github.com/TeamPorcupine/ProjectPorcupine/wiki/How-to-Test-a-Pull-Request) (rather than reproducing the instructions here).
 
-## Beads
+## Linear
 
-Need a section here on Beads for collaborators (Core Team):
-- What are Beads?
-- How to create issues as Beads?
-- How to attach a Bead to an existing (user created) Issue?
-- How to keep them in sync with the main repository?
-- How to address Beads with AI agents and create pull requests to close them?
+Linear is a Project/Issue management system that collaborators are starting to use to track internal issues, feature projects, and behind the scenes architecture work; keeping these kinds of issues out of the public facing GitHub Issues.
 
+- **Need a Linear account?** Contact Ian and get assigned to the CoolProp Linear Team for CoolProp maintainers.
+
+- **Why Linear?** 
+   - Linear can be accessed through the Web interface at https://Linear.com.
+   - The app for Windows, OSX, and iOS provide all of the Web functionality and more.  In fact, the app looks very much like the Claude Desktop app.
+   - CoolProp issues can be created as independent stand-alone issues, or as part of a "Project" (Several projects are already defined).
+   - Referencing CoolProp issues in a PR automatically change the issue's status in Linear based on the status of the PR, very much like the GitHub issue numbers.
+      - New issues are unassigned and show up with a status of `Backlog`
+      - When a PR is opened to CoolProp/CoolProp, referencing the Issue number (COO-###) it moves to `In Progress`
+      - When a PR states that is `Closes COO-###", the issue is `Done` when the PR is merged
+   - Issues can be broken down into sub-issues to have Agents work through them one at a time, testing each step before moving on to the next.
+   - AI agents, like Claude, interact extremely well with Linear through their built-in Linear MCP connectors.  They can read issues to get the goal and intent of an effort, create issues, and break a task down into component parts as sub-issues.
+   - Issues can be claimed by members of the CoolProp Team so that collaborators know which backlog items are already being worked by another team member, avoiding duplication of effot.
+   - Projects can be created that may consist of many issues/tasks that each have their own sub-issues/steps for careful implementation and testing along the way.
+
+- **How to attach a Linear issue to an existing (user created) Issue?**
+   - Simply name the GitHub issue number (e.g. #3256) in the Linear issue.  If using an agent, have the agent create the Linear issue tied to a user Issue on GitHub.  The closing PR can then state that it Closes COO_<###> and Closes #3256 to close 
+
+- **How to keep them in sync with the main repository?**
+   - You don't.  Linear does not have a database that is committed to the repo like Beads did.  It is tied to GitHub only through its references to issue and PR numbers.  This was the source of confusion with Beads and part of the reason to switch to Linear. 
+   - If using an Agent, a Linear issue can always be tied to the GitHub issue number.
+
+- **How to address Linear issues with AI agents and create pull requests to close them?**
+   - Simply give the agent the Linear COO-<number> to be worked on and let the agent take it from there.
+
+- **So Which Issues go where?  Isn't Linear redundant?**
+   - No, there is a segregation of issues between GitHub and Linear.
+   - **GitHub Issues:** Users will still post issues on GitHub, since they don't have access to Linear.  These issues are beneficial to users to be able to see other issues that are open or have been addressed before they post their own issue.  For example:
+      - A fluid model is returning strange values for viscosity
+      - A specific state property call does not converge for a specific fluid
+      - A user is having trouble compiling a wrapper per the docs instructioons
+   - **Linear Issues:** Think of Linear issues more as Projects, Tasks, and Task steps to help guide behind the scenes feature implementations, or large refactoring projects, or other infrastructure modifications.  There are projects/tasks that really don't belong on the public GitHub site as "issues", warning the users of a potential problem with the code.  At some point these are efforts that need to be announced to the user community, but they don't need to be drug through the development effort. For example:
+      - Addition of a new backend
+      - Refactoring the code to a new C++ standard
+      - Changing or fixing CI or CMake behavior to improve automation and efficiency
+      - Working on new, more robust two-phase solvers 
+   - Segregating issues in this way will keep user encountered issues/problems and their resolutions on GitHub and Collaborator/Maintainer development efforts private and keep them from cluttering up the GitHub Issues list.  GitHub issues should only be duplicated as a Linear Project/Issue if a more involved restructuring effort, solver model, or feature is required to solve the GitHub issue.
