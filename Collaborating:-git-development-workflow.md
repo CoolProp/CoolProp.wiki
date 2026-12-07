@@ -77,7 +77,7 @@ Linear is a Project/Issue management system that collaborators are starting to u
       - When a PR is opened to CoolProp/CoolProp, referencing the Issue number (COO-###) it moves to `In Progress`
       - When a PR states that is `Closes COO-###", the issue is `Done` when the PR is merged
    - Issues can be broken down into sub-issues to have Agents work through them one at a time, testing each step before moving on to the next.
-   - AI agents, like Claude, interact extremely well with Linear through their built-in Linear MCP connectors.  They can read issues to get the goal and intent of an effort, create issues, and break a task down into component parts as sub-issues.
+   - AI agents, like Claude, interact extremely well with Linear through their built-in Linear MCP connectors.  They can read issues to get the goal and intent of an effort, create issues, and break a task down into component parts as sub-issues. In the process of working on an issue, other out-of-scope issues may be discovered and the agent can create new `backlog` issues to that they are tracked and not forgotten.
    - Issues can be claimed by members of the CoolProp Team so that collaborators know which backlog items are already being worked by another team member, avoiding duplication of effot.
    - Projects can be created that may consist of many issues/tasks that each have their own sub-issues/steps for careful implementation and testing along the way.
 
