@@ -82,7 +82,8 @@ Linear is a Project/Issue management system that collaborators are starting to u
    - Projects can be created that may consist of many issues/tasks that each have their own sub-issues/steps for careful implementation and testing along the way.
 
 - **How to attach a Linear issue to an existing (user created) Issue?**
-   - Simply name the GitHub issue number (e.g. #3256) in the Linear issue.  If using an agent, have the agent create the Linear issue tied to a user Issue on GitHub.  The closing PR can then state that it Closes COO_<###> and Closes #3256 to close 
+   - Simply name the GitHub issue number (e.g. #3256) in the Linear issue.  If using an agent, have the agent create the Linear issue tied to a user Issue on GitHub.  The closing PR can then state that it Closes COO_<###> and Closes #3256 to close the Linear issue and the GitHub Issue at the same time.
+   > **WARNING:** See Linear account limits section below and weigh the benefits of carrying a mirrored issue in Linear.
 
 - **How to keep them in sync with the main repository?**
    - You don't.  Linear does not have a database that is committed to the repo like Beads did.  It is tied to GitHub only through its references to issue and PR numbers.  This was the source of confusion with Beads and part of the reason to switch to Linear. 
@@ -93,13 +94,24 @@ Linear is a Project/Issue management system that collaborators are starting to u
 
 - **So Which Issues go where?  Isn't Linear redundant?**
    - No, there is a segregation of issues between GitHub and Linear.
-   - **GitHub Issues:** Users will still post issues on GitHub, since they don't have access to Linear.  These issues are beneficial to users to be able to see other issues that are open or have been addressed before they post their own issue.  For example:
+   - **GitHub Issues:** Users will still post issues on GitHub, since they don't have access to Linear.  These issues are beneficial to users to be able to see other issues that are open or have been addressed before they post their own issue.  Ask the question, `"If a user/contributor is filing an issue, would seeing this existing issue help them?"`   For example:
       - A fluid model is returning strange values for viscosity
       - A specific state property call does not converge for a specific fluid
       - A user is having trouble compiling a wrapper per the docs instructioons
-   - **Linear Issues:** Think of Linear issues more as Projects, Tasks, and Task steps to help guide behind the scenes feature implementations, or large refactoring projects, or other infrastructure modifications.  There are projects/tasks that really don't belong on the public GitHub site as "issues", warning the users of a potential problem with the code.  At some point these are efforts that need to be announced to the user community, but they don't need to be drug through the development effort. For example:
-      - Addition of a new backend
+   - **Linear Issues:** Think of Linear issues more as Projects, Tasks, and Task steps to help guide behind the scenes feature implementations, or large refactoring projects, or other infrastructure modifications.  There are projects/tasks that really don't belong on the public GitHub site as "issues", warning the users of a potential problem with the code.  At some point these are efforts that need to be announced to the user community, but they don't need to be drug through the development effort.  Ask the question, `"Does this issue/project (with agent sub-issues/steps) help the user or just add clutter to the GitHub Issues, obscuring real user Issues on GitHub?"` For example:
+      - Addition of a new backend or a new feature that doesn't address an issue per se.
       - Refactoring the code to a new C++ standard
       - Changing or fixing CI or CMake behavior to improve automation and efficiency
       - Working on new, more robust two-phase solvers 
    - Segregating issues in this way will keep user encountered issues/problems and their resolutions on GitHub and Collaborator/Maintainer development efforts private and keep them from cluttering up the GitHub Issues list.  GitHub issues should only be duplicated as a Linear Project/Issue if a more involved restructuring effort, solver model, or feature is required to solve the GitHub issue.
+
+<br>
+
+  > **LINEAR ACCOUNT LIMITS**
+  > CoolProp uses a free Linear Account.  Paid plans are pricey (~10 per user per month).  This limits the maintainer's team to 250 *active* issues **Total**.  Even issues marked `Done` count against this *active* issues limit.  Exercise discernment before arbitrarily opening a Linear issue.
+  > - `Done` issues are archived after they are 30-days old per the team settings, so they will hang around for a while after being completed.
+  > - Archived issues do not count against the 250-Issue usage limit.
+  > - Archived issues can still be viewed and even restored as an *active* issue if further work needs to be continued.
+  > - Linear has removed the ability to *manually* archive (because users were abusing this feature instead of deleting unwanted issues)
+  > - If a Linear issue is superseded, overcome by events, or determined not to be real --> Delete it!  Do not mark it as `Done` or `Canceled`. 
+  > - Active issues that haven't been completed, canceled, or updated in 6 months will be marked as `Cancelled`.  These will still count against the *active* issue limit and should be cleaned up periodically, making a determination if they are still valid and worth keeping, or just deleting.
